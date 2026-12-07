@@ -12,7 +12,7 @@ export default function Now() {
             <span className="k">learning:</span>{'     [system design, BullMQ + Redis,\n                CI/CD with GitHub Actions]\n'}
             <span className="k">building:</span>{'     '}<span className="s">DevPulse v2</span>{'\n'}
             <span className="c">{'  - background workers on a queue\n  - webhook alerts\n  - SSL certificate expiry checks\n  - OpenAPI docs'}</span>{'\n'}
-            <span className="k">contributing:</span>{' '}<span className="s">SymPy and Python open source</span>{'\n'}
+            <span className="k">contributing:</span>{' '}<span className="s">Python and Node.js open source</span>{'\n'}
             <span className="k">goal:</span>{'         '}<span className="s">GSoC / LFX Mentorship 2027</span>
           </pre>
           <ol className="timeline">

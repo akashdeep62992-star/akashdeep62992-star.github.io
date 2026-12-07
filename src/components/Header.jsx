@@ -1,6 +1,7 @@
 const links = [
   { href: '#work', label: 'Work' },
   { href: '#skills', label: 'Skills' },
+  { href: '#open-source', label: 'Open source' },
   { href: '#achievements', label: 'Achievements' },
   { href: '#now', label: 'Now' },
 ]

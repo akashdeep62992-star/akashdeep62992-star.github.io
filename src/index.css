@@ -181,3 +181,4 @@ img{max-width:100%}
 .achievement h3{font-size:1.35rem}
 .achievement .label{line-height:1.5}
 .achievement p{color:var(--muted)}
+.pr-link{margin-top:auto;padding-top:6px;font:.82rem var(--mono);color:var(--accent);overflow-wrap:anywhere}

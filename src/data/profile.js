@@ -123,7 +123,8 @@ export const timeline = [
   { when: 'Jul 2026', title: 'Forex Prediction App', text: 'First ML project: LSTM, GRU and XGBoost forecasting with a Streamlit UI.' },
   { when: 'Nov 2026', title: 'DevPulse launched', text: 'Full-stack monitoring platform deployed with MongoDB Atlas.' },
   { when: 'Nov 2026', title: 'Contribution Tracker launched', text: 'Flask + React app, Dockerised, deployed with PostgreSQL.' },
-  { when: 'Next', title: 'Open-source contributions', text: 'First pull requests to SymPy, then DevPulse v2 with queues and CI.' },
+  { when: 'Dec 2026', title: 'First open-source PRs merged', text: 'Mongoose, SymPy and NVIDIA NeMo Agent Toolkit.' },
+  { when: 'Next', title: 'DevPulse v2', text: 'Background workers on a queue, and CI.' },
 ]
 
 export const achievements = [
@@ -133,5 +134,33 @@ export const achievements = [
     when: '2025',
     org: 'Robolution, BIT Mesra',
     text: 'Secured second position in a 16-hour hackathon with team Four Pointers.',
+  },
+]
+
+// Merged pull requests only.
+export const contributions = [
+  {
+    project: 'Mongoose',
+    ref: 'Automattic/mongoose #16791',
+    url: 'https://github.com/Automattic/mongoose/pull/16791',
+    when: 'Dec 2026',
+    text: 'Added missing TypeScript typings for $init(), $isModified(), $populated() and $validate(), with a type test.',
+    tags: ['TypeScript', 'MongoDB'],
+  },
+  {
+    project: 'SymPy',
+    ref: 'sympy/sympy #31436',
+    url: 'https://github.com/sympy/sympy/pull/31436',
+    when: 'Dec 2026',
+    text: 'Stopped “from sympy import *” from exposing the internal evalf and release modules, which caused confusing errors.',
+    tags: ['Python'],
+  },
+  {
+    project: 'NVIDIA NeMo Agent Toolkit',
+    ref: 'NVIDIA/NeMo-Agent-Toolkit #2687',
+    url: 'https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2687',
+    when: 'Dec 2026',
+    text: 'Fixed file server docs whose upload examples failed with HTTP 422, correcting the request format and port.',
+    tags: ['Docs', 'REST API'],
   },
 ]
