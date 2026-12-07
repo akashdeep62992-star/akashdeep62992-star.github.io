@@ -29,15 +29,6 @@ export const projects = [
     ],
     tags: ['Node.js', 'Express 5', 'MongoDB', 'React 19', 'Tailwind v4', 'Vitest'],
     sideLabel: 'Architecture',
-    diagram: `React (Vite) ──/api──▶ Express API ──▶ MongoDB
-                          │              ▲
-                          ▼              │
-                 Scheduler (5s tick) ────┘
-                          │ claims due monitors
-                          ▼
-                 Checker (fetch + SSRF guard)
-                          ▼
-                 State machine ──▶ Incident + Alert`,
     stats: [
       ['p95', 'latency tracked'],
       ['2×', 'failures before alert'],
@@ -63,13 +54,6 @@ export const projects = [
     ],
     tags: ['Python', 'Flask 3', 'SQLAlchemy', 'PostgreSQL', 'React 18', 'Docker', 'pytest'],
     sideLabel: 'How it deploys',
-    diagram: `Dockerfile
- ├─ stage 1: npm run build  (React + Vite)
- └─ stage 2: gunicorn Flask
-              ├─ /api/*   GitHub sync, goals
-              └─ /*       static React build
-
-render.yaml ─▶ web service + PostgreSQL`,
     stats: [
       ['1', 'URL, no CORS'],
       ['12mo', 'activity chart'],
@@ -94,16 +78,6 @@ render.yaml ─▶ web service + PostgreSQL`,
     ],
     tags: ['TensorFlow', 'scikit-learn', 'XGBoost', 'pandas', 'Streamlit', 'Docker'],
     sideLabel: 'Pipeline',
-    diagram: `CSV prices ─▶ feature engineering
-                 │  EMA · RSI · MACD
-                 ▼
-     ┌───────────┼───────────┐
-    LSTM        GRU       XGBoost
-     └───────────┼───────────┘
-                 ▼
-     K-means zones ─▶ trade plan
-                 ▼
-            backtest report`,
     stats: [
       ['3', 'forecast models'],
       ['ATR', 'stop-loss'],

@@ -3,24 +3,26 @@ import SectionHead from './SectionHead.jsx'
 
 export default function OpenSource() {
   return (
-    <section id="open-source">
+    <section id="open-source" className="sky">
       <div className="wrap">
-        <SectionHead label="Contributions" title="Open source">
+        <SectionHead title="Open source">
           Pull requests reviewed and merged by the maintainers of each project.
         </SectionHead>
-        <div className="achievements">
+        <ul className="ledger">
           {contributions.map((c) => (
-            <article key={c.url} className="achievement">
-              <span className="state live">Merged · {c.when}</span>
+            <li key={c.url}>
               <h3>{c.project}</h3>
-              <p>{c.text}</p>
-              <div className="tags">
-                {c.tags.map((t) => <span key={t} className="tag">{t}</span>)}
+              <div>
+                <p>{c.text}</p>
+                <p className="stack">{c.tags.join(', ')}</p>
               </div>
-              <a className="pr-link" href={c.url} target="_blank" rel="noopener noreferrer">{c.ref}</a>
-            </article>
+              <div className="ledger-ref">
+                <span>Merged {c.when}</span>
+                <a href={c.url} target="_blank" rel="noopener noreferrer">{c.ref}</a>
+              </div>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   )

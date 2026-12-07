@@ -15,7 +15,7 @@ function CopyEmail({ email }) {
   }
   return (
     <div className="email-row">
-      <span className="email-text mono">{email}</span>
+      <span className="email-text">{email}</span>
       <button type="button" className="copy-btn" onClick={copy}>
         {copied ? 'Copied' : 'Copy'}
       </button>
@@ -25,12 +25,11 @@ function CopyEmail({ email }) {
 
 export default function Contact() {
   return (
-    <section id="contact">
+    <section id="contact" className="shirt">
       <div className="wrap">
         <div className="contact">
           <div>
-            <span className="label">Contact</span>
-            <h2 className="contact-title">Let's build something reliable.</h2>
+            <h2>Let's build something reliable.</h2>
             <p>
               I'm looking for backend developer roles and internships. Email is the best way to reach me.
             </p>

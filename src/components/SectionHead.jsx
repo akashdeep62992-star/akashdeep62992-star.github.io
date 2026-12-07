@@ -1,10 +1,7 @@
-export default function SectionHead({ label, title, children }) {
+export default function SectionHead({ title, children }) {
   return (
     <div className="sec-head">
-      <div>
-        <span className="label">{label}</span>
-        <h2>{title}</h2>
-      </div>
+      <h2>{title}</h2>
       {children && <p>{children}</p>}
     </div>
   )
