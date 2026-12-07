@@ -135,6 +135,13 @@ export const achievements = [
     org: 'Robolution, BIT Mesra',
     text: 'Secured second position in a 16-hour hackathon with team Four Pointers.',
   },
+  {
+    title: 'Meta Hacker Cup 2025',
+    result: 'Round 2',
+    when: '2025',
+    org: 'Meta',
+    text: 'Qualified for Round 2 of Meta’s global competitive programming contest. Ranked 780th in Round 1 and 1,180th in Round 2.',
+  },
 ]
 
 // Merged pull requests only.
