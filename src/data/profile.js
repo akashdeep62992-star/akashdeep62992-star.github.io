@@ -125,3 +125,13 @@ export const timeline = [
   { when: 'Nov 2026', title: 'Contribution Tracker launched', text: 'Flask + React app, Dockerised, deployed with PostgreSQL.' },
   { when: 'Next', title: 'Open-source contributions', text: 'First pull requests to SymPy, then DevPulse v2 with queues and CI.' },
 ]
+
+export const achievements = [
+  {
+    title: 'HackAway 2025',
+    result: '2nd place',
+    when: '2025',
+    org: 'Robolution, BIT Mesra',
+    text: 'Secured second position in a 16-hour hackathon with team Four Pointers.',
+  },
+]
