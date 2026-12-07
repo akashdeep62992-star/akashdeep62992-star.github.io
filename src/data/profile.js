@@ -7,7 +7,7 @@ export const profile = {
   // Add these to show extra contact buttons:
   email: 'akashdeep62992@gmail.com',
   linkedin: 'https://www.linkedin.com/in/akash-deep-967ba0451/',
-  resume: '',
+  resume: './Akashdeep_Resume.pdf',
 }
 
 export const projects = [

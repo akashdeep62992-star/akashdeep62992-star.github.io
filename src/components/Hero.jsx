@@ -37,6 +37,9 @@ export default function Hero() {
                 <LinkedInIcon /> LinkedIn
               </a>
             )}
+            {profile.resume && (
+              <a className="btn" href={profile.resume} target="_blank" rel="noopener noreferrer">Resume</a>
+            )}
           </div>
           <ul className="facts">
             <li><b>{projects.length}</b> shipped projects</li>
