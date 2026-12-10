@@ -97,7 +97,7 @@ export const timeline = [
   { when: 'Jul 2026', title: 'Forex Prediction App', text: 'First ML project: LSTM, GRU and XGBoost forecasting with a Streamlit UI.' },
   { when: 'Nov 2026', title: 'DevPulse launched', text: 'Full-stack monitoring platform deployed with MongoDB Atlas.' },
   { when: 'Nov 2026', title: 'Contribution Tracker launched', text: 'Flask + React app, Dockerised, deployed with PostgreSQL.' },
-  { when: 'Dec 2026', title: 'First open-source PRs merged', text: 'Apache Airflow, Mongoose, SymPy and NVIDIA NeMo Agent Toolkit.' },
+  { when: 'Dec 2026', title: 'First open-source PRs merged', text: 'Apache Airflow, Apache Superset, Mongoose, SymPy and NVIDIA NeMo Agent Toolkit.' },
   { when: 'Next', title: 'DevPulse v2', text: 'Background workers on a queue, and CI.' },
 ]
 
@@ -127,6 +127,14 @@ export const contributions = [
     when: 'Dec 2026',
     text: 'Fixed WasbBlobSensor ignoring the public_read option when checking for a blob in Azure Blob Storage, with a regression test.',
     tags: ['Python', 'Azure'],
+  },
+  {
+    project: 'Apache Superset',
+    ref: 'apache/superset #46817',
+    url: 'https://github.com/apache/superset/pull/46817',
+    when: 'Dec 2026',
+    text: 'Fixed SQL Lab’s Format SQL turning queries that use filter templates into “IN ()”, so formatting matches query execution, with unit tests.',
+    tags: ['Python', 'Flask'],
   },
   {
     project: 'Mongoose',
